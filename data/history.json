@@ -1,147 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-21T01:31:13.451973",
+  "last_updated": "2026-12-22T03:28:47.397457",
   "sent_items": {
-    "9d1da816f0581805": {
-      "date": "2026-11-21",
-      "title": "Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]",
-      "source": "hackernews"
-    },
-    "33f1c89959a2e456": {
-      "date": "2026-11-21",
-      "title": "Hurried Announcement: Alessandro Masullo GRH",
-      "source": "hackernews"
-    },
-    "46f23bce9e4ea947": {
-      "date": "2026-11-21",
-      "title": "Inkling 2 Mini",
-      "source": "hackernews"
-    },
-    "5baa5d8333d6108e": {
-      "date": "2026-11-21",
-      "title": "Unforced Navier-Stokes Singularity and the Generalized Riemann Hypothesis",
-      "source": "hackernews"
-    },
-    "0270b6d9d4beb27d": {
-      "date": "2026-11-21",
-      "title": "Language Models Can Rewrite Their Own Weights",
-      "source": "hackernews"
-    },
-    "849c3e9c8182812f": {
-      "date": "2026-11-21",
-      "title": "We promoted developers into architects without informing them",
-      "source": "hackernews"
-    },
-    "9c04e30a597c0b48": {
-      "date": "2026-11-21",
-      "title": "NINLIVE: The Nine Inch Nails live archive",
-      "source": "hackernews"
-    },
-    "b063372052df2bae": {
-      "date": "2026-11-21",
-      "title": "DreamCoder: Coding harness and IDE from the author of Mastering Emacs",
-      "source": "hackernews"
-    },
-    "4a66352c04d4b5a1": {
-      "date": "2026-11-21",
-      "title": "Valkey kills the skiplist, cuts sorted set overhead by up to 43%",
-      "source": "hackernews"
-    },
-    "0527d0499a332958": {
-      "date": "2026-11-21",
-      "title": "Sir Brian May adds new dimension to Hera asteroid",
-      "source": "hackernews"
-    },
-    "56e261894de6f266": {
-      "date": "2026-11-21",
-      "title": "Same Moon",
-      "source": "producthunt"
-    },
-    "1d6c2ea301ae951e": {
-      "date": "2026-11-21",
-      "title": "InteraOne",
-      "source": "producthunt"
-    },
-    "34007bf145064eb7": {
-      "date": "2026-11-21",
-      "title": "Groundwork",
-      "source": "producthunt"
-    },
-    "a3282bc6cfe8602c": {
-      "date": "2026-11-21",
-      "title": "tripps",
-      "source": "producthunt"
-    },
-    "8c5a0fd61f16819c": {
-      "date": "2026-11-21",
-      "title": "pickfit",
-      "source": "producthunt"
-    },
-    "1fd2bbd59a178f5c": {
-      "date": "2026-11-21",
-      "title": "DWaste",
-      "source": "producthunt"
-    },
-    "681e7c17d880e575": {
-      "date": "2026-11-21",
-      "title": "Mailpipe",
-      "source": "producthunt"
-    },
-    "00df97e63507bad8": {
-      "date": "2026-11-21",
-      "title": "NetSieve",
-      "source": "producthunt"
-    },
-    "e44d10d2afb5a7bb": {
-      "date": "2026-11-21",
-      "title": "Tell us your story, and we might read it on the CodeNewbie Podcast 🎙️",
-      "source": "devto"
-    },
-    "643b4daa04a3f6db": {
-      "date": "2026-11-21",
-      "title": "I can't believe the podcast I learned to code with is back!",
-      "source": "devto"
-    },
-    "aa712570634f2655": {
-      "date": "2026-11-21",
-      "title": "Dev Opportunity Radar #26: $85K Claude Corps Fellowship, a16z FDE Fellowship, and Reddit's $35K Game",
-      "source": "devto"
-    },
-    "9d739483744e944c": {
-      "date": "2026-11-21",
-      "title": "Agentic engineering a smart home energy system with Antigravity and Gemini 4",
-      "source": "devto"
-    },
-    "dd54a43c84931db4": {
-      "date": "2026-11-21",
-      "title": "Cozy Bytes 🍺 | Rust::Who Owns the Cat? 🐈🦀",
-      "source": "devto"
-    },
-    "9cff159d7e57a4f0": {
-      "date": "2026-11-21",
-      "title": "Everybody Has an AI Apocalypse Story. Almost Nobody Reads the Fine Print.",
-      "source": "devto"
-    },
-    "88afc8581611d138": {
-      "date": "2026-11-21",
-      "title": "Your Error Survived the Wrapper. Did Its Code Survive the Trace?",
-      "source": "devto"
-    },
-    "0fdf3d3e35b610ff": {
-      "date": "2026-11-21",
-      "title": "Zombie Sweep on Google Cloud: A Daily Waste Report on AlloyDB Express, With a Database Bill You Can ",
-      "source": "devto"
-    },
-    "5648252a2eb384eb": {
-      "date": "2026-11-21",
-      "title": "Marking a container unhealthy didn't stop it from taking traffic",
-      "source": "devto"
-    },
-    "0671ec0c303915df": {
-      "date": "2026-11-21",
-      "title": "Day 88: A Marker in the File and a Disputed Status Code",
-      "source": "devto"
-    },
     "2df9c52b7c22e96a": {
       "date": "2026-11-22",
       "title": "Lean verification of the Riemann Hypothesis",
@@ -4645,6 +4505,176 @@
     "9660013ea25c5cd2": {
       "date": "2026-12-21",
       "title": "debpalash / VoiceStudio",
+      "source": "github"
+    },
+    "f308303526f7cfeb": {
+      "date": "2026-12-22",
+      "title": "WhatsUp",
+      "source": "producthunt"
+    },
+    "b0c4b804683b9ba1": {
+      "date": "2026-12-22",
+      "title": "Raycast Agents",
+      "source": "producthunt"
+    },
+    "8421b875aef71f93": {
+      "date": "2026-12-22",
+      "title": "Elyx",
+      "source": "producthunt"
+    },
+    "2335aa6303270a07": {
+      "date": "2026-12-22",
+      "title": "Lake Browser",
+      "source": "producthunt"
+    },
+    "6b5148aabe77c04a": {
+      "date": "2026-12-22",
+      "title": "A1152 Mouse Performance",
+      "source": "producthunt"
+    },
+    "eeca18879f410d77": {
+      "date": "2026-12-22",
+      "title": "OpenWaka",
+      "source": "producthunt"
+    },
+    "c13dfce113b30563": {
+      "date": "2026-12-22",
+      "title": "Boski",
+      "source": "producthunt"
+    },
+    "9a8d4b521ea563ab": {
+      "date": "2026-12-22",
+      "title": "Tembo Bots",
+      "source": "producthunt"
+    },
+    "a359df992d2224a2": {
+      "date": "2026-12-22",
+      "title": "Opus 5.6 can't write a tokenizer",
+      "source": "hackernews"
+    },
+    "0459a34573ae0071": {
+      "date": "2026-12-22",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "source": "hackernews"
+    },
+    "8db2ae057aaecdc8": {
+      "date": "2026-12-22",
+      "title": "Pi Roam",
+      "source": "hackernews"
+    },
+    "421eb017ae78ca6f": {
+      "date": "2026-12-22",
+      "title": "Don't cancel your subscriptions, open-source your traces",
+      "source": "hackernews"
+    },
+    "1f71b050f1ddf6bc": {
+      "date": "2026-12-22",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "source": "hackernews"
+    },
+    "4420a8b7498d62f9": {
+      "date": "2026-12-22",
+      "title": "Google Antigravity on Android and iOS",
+      "source": "hackernews"
+    },
+    "4f3bda3049c3d093": {
+      "date": "2026-12-22",
+      "title": "Kimi K3.2 Flash",
+      "source": "hackernews"
+    },
+    "43fee926fad23c1f": {
+      "date": "2026-12-22",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "source": "hackernews"
+    },
+    "f6b90900bc490ff5": {
+      "date": "2026-12-22",
+      "title": "Apple Container (2025)",
+      "source": "hackernews"
+    },
+    "b8109e3f4bc374e1": {
+      "date": "2026-12-22",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "source": "hackernews"
+    },
+    "767d347ecb8d3de3": {
+      "date": "2026-12-22",
+      "title": "I'm going on parental leave",
+      "source": "devto"
+    },
+    "012cd39d227743ca": {
+      "date": "2026-12-22",
+      "title": "The worst advice juniors get is \"just build something\"",
+      "source": "devto"
+    },
+    "8b3f25e362d455b8": {
+      "date": "2026-12-22",
+      "title": "12,000 Reactions to Deleting It: What Went Wrong With Anthropic's New Language",
+      "source": "devto"
+    },
+    "bd35feb08b484b3a": {
+      "date": "2026-12-22",
+      "title": "music monday",
+      "source": "devto"
+    },
+    "e5e29c01326804ea": {
+      "date": "2026-12-22",
+      "title": "The Third Cup: My Build Passed, My First Video Didn't",
+      "source": "devto"
+    },
+    "d33298ce6b7d07a6": {
+      "date": "2026-12-22",
+      "title": "One llama.cpp Commit Makes Gemma 4 E2B Read Prompts 2.59x Faster on an Intel Iris Xe",
+      "source": "devto"
+    },
+    "944e13cb7d9257f1": {
+      "date": "2026-12-22",
+      "title": "My phone felt the microwave running. My agent read the numbers and said it didn't know.",
+      "source": "devto"
+    },
+    "0219abf0b57f1ce4": {
+      "date": "2026-12-22",
+      "title": "Embeddings Explained: From LLM Internals to Vector Databases and RAG",
+      "source": "devto"
+    },
+    "7358662a6c83a631": {
+      "date": "2026-12-22",
+      "title": "We Understand Our Systems Less Than We Think",
+      "source": "devto"
+    },
+    "26bb293ebbf289ca": {
+      "date": "2026-12-22",
+      "title": "We built a Dynamic Island for Windows screenshots. Should ASNIPP become our open source app series?",
+      "source": "devto"
+    },
+    "2ca86b15449462fc": {
+      "date": "2026-12-22",
+      "title": "NVIDIA / garak",
+      "source": "github"
+    },
+    "1b3010101444e047": {
+      "date": "2026-12-22",
+      "title": "scenario-labs / skills",
+      "source": "github"
+    },
+    "a90d342e2181a927": {
+      "date": "2026-12-22",
+      "title": "affaan-m / ECC",
+      "source": "github"
+    },
+    "34c5b7ee920b2ba1": {
+      "date": "2026-12-22",
+      "title": "HuskerMinion / techo5",
+      "source": "github"
+    },
+    "8cb2696cd213759c": {
+      "date": "2026-12-22",
+      "title": "deepseek-ai / 3FS",
+      "source": "github"
+    },
+    "4ec6d5af71eebc5a": {
+      "date": "2026-12-22",
+      "title": "ZhuLinsen / daily_stock_analysis",
       "source": "github"
     }
   }
