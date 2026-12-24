@@ -1,147 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-23T02:52:17.773611",
+  "last_updated": "2026-12-24T02:54:24.613249",
   "sent_items": {
-    "22ec5246ece46e2f": {
-      "date": "2026-11-23",
-      "title": "The Birds of GTA 6: A Field Guide to Vice City and Leonida's Wildlife",
-      "source": "hackernews"
-    },
-    "f22fe240c1087c85": {
-      "date": "2026-11-23",
-      "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
-      "source": "hackernews"
-    },
-    "11b36f8a9adc216d": {
-      "date": "2026-11-23",
-      "title": "A miniature San Francisco with live buses, planes and boats",
-      "source": "hackernews"
-    },
-    "10e92aee0ceaa1a0": {
-      "date": "2026-11-23",
-      "title": "Free alternative TV network built from the Internet Archive's forgotten videos",
-      "source": "hackernews"
-    },
-    "f5a57ad935f3a3a0": {
-      "date": "2026-11-23",
-      "title": "Cathedral floor emerges in Sudan, revealing one of the biggest medieval churches",
-      "source": "hackernews"
-    },
-    "438ca2090a9b9149": {
-      "date": "2026-11-23",
-      "title": "GL.iNet Security Notice 2026-11-20",
-      "source": "hackernews"
-    },
-    "66cc21b933434080": {
-      "date": "2026-11-23",
-      "title": "Nyx, the Oldest Internet Service Provider",
-      "source": "hackernews"
-    },
-    "2ee025d052cf7761": {
-      "date": "2026-11-23",
-      "title": "The Usefulness of Useless Knowledge [pdf] (1939)",
-      "source": "hackernews"
-    },
-    "58bd064b240b321f": {
-      "date": "2026-11-23",
-      "title": "Masullo on the Riemann Hypothesis",
-      "source": "hackernews"
-    },
-    "215fe07a7c8dd267": {
-      "date": "2026-11-23",
-      "title": "The struggle for freedom: How BSD escaped AT&T licensing",
-      "source": "hackernews"
-    },
-    "0fa45ee42a9d910e": {
-      "date": "2026-11-23",
-      "title": "Pushback",
-      "source": "producthunt"
-    },
-    "8b49a56e8e70819f": {
-      "date": "2026-11-23",
-      "title": "oovi",
-      "source": "producthunt"
-    },
-    "877aabf3e0a50be2": {
-      "date": "2026-11-23",
-      "title": "Omi CLI",
-      "source": "producthunt"
-    },
-    "cd984bb08d0f7504": {
-      "date": "2026-11-23",
-      "title": "MeshLive",
-      "source": "producthunt"
-    },
-    "23d9b163a52c8291": {
-      "date": "2026-11-23",
-      "title": "Creavit Studio 4.0",
-      "source": "producthunt"
-    },
-    "3c7ecfd488bc9d6c": {
-      "date": "2026-11-23",
-      "title": "Mockreel",
-      "source": "producthunt"
-    },
-    "cb3e0e6ce4ab6a39": {
-      "date": "2026-11-23",
-      "title": "Leapdeck",
-      "source": "producthunt"
-    },
-    "c945238e3ae4a431": {
-      "date": "2026-11-23",
-      "title": "TeaserKit",
-      "source": "producthunt"
-    },
-    "f5973b5b64346a1a": {
-      "date": "2026-11-23",
-      "title": "Necoz Is Building a New House!! 🛸 All Cats, Follow Me!! 🐈🚀",
-      "source": "devto"
-    },
-    "f53a38759ad5d84c": {
-      "date": "2026-11-23",
-      "title": "I turned my GitHub contribution graph into a Bloomberg-style trading terminal",
-      "source": "devto"
-    },
-    "2efef58a538ce648": {
-      "date": "2026-11-23",
-      "title": "The Third Cup: Five Elements, One IT Company",
-      "source": "devto"
-    },
-    "f43bf3aa60643f0d": {
-      "date": "2026-11-23",
-      "title": "I Made My RAG Safer. It Got Worse Under Load",
-      "source": "devto"
-    },
-    "0cb47c796acf1943": {
-      "date": "2026-11-23",
-      "title": "Day 90: A Mask in the Way and a Policy Pointing at Nothing",
-      "source": "devto"
-    },
-    "a3c90946e38513ff": {
-      "date": "2026-11-23",
-      "title": "Monuments of India, Part 4: 100 New Monuments, from Harappan Dholavira to the Chenab Rail Bridge",
-      "source": "devto"
-    },
-    "0dced1ea9e520365": {
-      "date": "2026-11-23",
-      "title": "Glint: type and speak with your eyebrows and your breath",
-      "source": "devto"
-    },
-    "ffc2405bd69c8c3a": {
-      "date": "2026-11-23",
-      "title": "Peek: a horror game where your MacBook lid is your eyelids",
-      "source": "devto"
-    },
-    "fafd30ae0f0ad704": {
-      "date": "2026-11-23",
-      "title": "How long it actually takes a GPGME fix to reach Ubuntu",
-      "source": "devto"
-    },
-    "8962fe7be2381edc": {
-      "date": "2026-11-23",
-      "title": "C++ STL: WHERE HAVE YOU BEEN ALL MY LIFE? 😭",
-      "source": "devto"
-    },
     "e27c29bc7a7b7b74": {
       "date": "2026-11-24",
       "title": "Nvidia Reinstates Jensen Huang as CEO",
@@ -4706,6 +4566,211 @@
       "date": "2026-12-23",
       "title": "Software Forged in Fire",
       "source": "devto"
+    },
+    "a3cb3b0c1fa9af9d": {
+      "date": "2026-12-24",
+      "title": "YoLearn Live Tutor",
+      "source": "producthunt"
+    },
+    "95cfaa1d3a876e99": {
+      "date": "2026-12-24",
+      "title": "Playyy",
+      "source": "producthunt"
+    },
+    "b61a600c3b9e4587": {
+      "date": "2026-12-24",
+      "title": "Browser use Permission Layer for agents",
+      "source": "producthunt"
+    },
+    "6a172d6286727e7f": {
+      "date": "2026-12-24",
+      "title": "Muse Glimmer 1.5",
+      "source": "producthunt"
+    },
+    "3d1add94b5f608c9": {
+      "date": "2026-12-24",
+      "title": "Things MCP",
+      "source": "producthunt"
+    },
+    "3cf876fe44aa702e": {
+      "date": "2026-12-24",
+      "title": "edie",
+      "source": "producthunt"
+    },
+    "85d1d567813ce7be": {
+      "date": "2026-12-24",
+      "title": "Pulse Browser",
+      "source": "producthunt"
+    },
+    "bbf5ea38152fe7ed": {
+      "date": "2026-12-24",
+      "title": "Shellvetica",
+      "source": "hackernews"
+    },
+    "f715733673829b9a": {
+      "date": "2026-12-24",
+      "title": "We are entering the software singularity",
+      "source": "hackernews"
+    },
+    "30876b90eefec7d4": {
+      "date": "2026-12-24",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "source": "hackernews"
+    },
+    "2adaa692b1a7baf0": {
+      "date": "2026-12-24",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "source": "hackernews"
+    },
+    "eda94bbf6bcef116": {
+      "date": "2026-12-24",
+      "title": "Paged Out Issue #10 [pdf]",
+      "source": "hackernews"
+    },
+    "1be9e64f3141fefc": {
+      "date": "2026-12-24",
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "source": "hackernews"
+    },
+    "81af0872f72163c7": {
+      "date": "2026-12-24",
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "source": "hackernews"
+    },
+    "96f427cfc47d81ac": {
+      "date": "2026-12-24",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "source": "hackernews"
+    },
+    "2d33edce73e3f257": {
+      "date": "2026-12-24",
+      "title": "I Stand with ASML",
+      "source": "hackernews"
+    },
+    "c37c1601e0e3de90": {
+      "date": "2026-12-24",
+      "title": "A Sonnet for Another Machine",
+      "source": "hackernews"
+    },
+    "faaf2ea27c7452a8": {
+      "date": "2026-12-24",
+      "title": "is-kit Reached 300 Stars ⭐🎉 100+ Stars in Just One Month?!",
+      "source": "devto"
+    },
+    "5b3e1f0668348dcc": {
+      "date": "2026-12-24",
+      "title": "I Built an Agentic Video Editor Without Reading the Code",
+      "source": "devto"
+    },
+    "ee450ccb9601798b": {
+      "date": "2026-12-24",
+      "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
+      "source": "devto"
+    },
+    "ac6ece17965d68a5": {
+      "date": "2026-12-24",
+      "title": "How to Stop Proving the Wrong Bug Theory",
+      "source": "devto"
+    },
+    "acaac461699e25bf": {
+      "date": "2026-12-24",
+      "title": "A gift skill tried to take 12 family secrets. I gave my agent tickets.",
+      "source": "devto"
+    },
+    "a6119ef9f2d801a4": {
+      "date": "2026-12-24",
+      "title": "CloudWatch now speaks OpenTelemetry. You might not need that Collector",
+      "source": "devto"
+    },
+    "59dff5ae7edfa9dc": {
+      "date": "2026-12-24",
+      "title": "React ref is null but the element is in the DOM?",
+      "source": "devto"
+    },
+    "b13cd2ed29ccd113": {
+      "date": "2026-12-24",
+      "title": "Rust Saves You Memory. Speed Is Driven by the Underlying Model",
+      "source": "devto"
+    },
+    "33f7a9cb253b54f4": {
+      "date": "2026-12-24",
+      "title": "AWS Data Services I'd Stop Paying For in 2027",
+      "source": "devto"
+    },
+    "1706ad6e7489612c": {
+      "date": "2026-12-24",
+      "title": "I Asked My C# Agent How Many Customers Live in Dubai. It Tried to Send 67,000 Tokens.",
+      "source": "devto"
+    },
+    "d29312cdd3b35e1a": {
+      "date": "2026-12-24",
+      "title": "mlflow / mlflow",
+      "source": "github"
+    },
+    "2ca2df989642b59e": {
+      "date": "2026-12-24",
+      "title": "pydantic / pydantic",
+      "source": "github"
+    },
+    "3a282443f1fc7fd9": {
+      "date": "2026-12-24",
+      "title": "apache / kafka",
+      "source": "github"
+    },
+    "ba546c62102474ab": {
+      "date": "2026-12-24",
+      "title": "solidjs / solid",
+      "source": "github"
+    },
+    "f43dc28dacfdd0a3": {
+      "date": "2026-12-24",
+      "title": "sveltejs / svelte",
+      "source": "github"
+    },
+    "9ada988b350746ad": {
+      "date": "2026-12-24",
+      "title": "golang / go",
+      "source": "github"
+    },
+    "7ee4908d4f0b9e64": {
+      "date": "2026-12-24",
+      "title": "dmlc / xgboost",
+      "source": "github"
+    },
+    "6caed060135fb093": {
+      "date": "2026-12-24",
+      "title": "vllm-project / vllm",
+      "source": "github"
+    },
+    "feb34faf0b30f401": {
+      "date": "2026-12-24",
+      "title": "n8n-io / n8n",
+      "source": "github"
+    },
+    "6e7bfea2850d1ffd": {
+      "date": "2026-12-24",
+      "title": "electron / electron",
+      "source": "github"
+    },
+    "0666c423761a7c81": {
+      "date": "2026-12-24",
+      "title": "eslint / eslint",
+      "source": "github"
+    },
+    "361d8d37c3971cf9": {
+      "date": "2026-12-24",
+      "title": "ruvnet / RuView",
+      "source": "github"
+    },
+    "01f33f54fbb117b4": {
+      "date": "2026-12-24",
+      "title": "gohugoio / hugo",
+      "source": "github"
+    },
+    "f9a66018c970cece": {
+      "date": "2026-12-24",
+      "title": "mongodb / mongo",
+      "source": "github"
     }
   }
 }
