@@ -1,142 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-24T02:54:24.613249",
+  "last_updated": "2026-12-25T02:44:46.628315",
   "sent_items": {
-    "e27c29bc7a7b7b74": {
-      "date": "2026-11-24",
-      "title": "Nvidia Reinstates Jensen Huang as CEO",
-      "source": "hackernews"
-    },
-    "17de5cdec97671af": {
-      "date": "2026-11-24",
-      "title": "Ladybird is now in alpha",
-      "source": "hackernews"
-    },
-    "a275508edaf787c5": {
-      "date": "2026-11-24",
-      "title": "Stalwart is now a drop-in replacement for Microsoft Exchange",
-      "source": "hackernews"
-    },
-    "c5535432c4b2ca80": {
-      "date": "2026-11-24",
-      "title": "GPUI is getting its own repository",
-      "source": "hackernews"
-    },
-    "d564c737008a1d15": {
-      "date": "2026-11-24",
-      "title": "Bored.com: Fun, interesting and cool websites to explore when bored",
-      "source": "hackernews"
-    },
-    "01b3b82265502571": {
-      "date": "2026-11-24",
-      "title": "New York Bans Subscription and Post-Purchase Fees on Cars",
-      "source": "hackernews"
-    },
-    "e8fbb6082d9f28f6": {
-      "date": "2026-11-24",
-      "title": "Modernizing iperf/iperf3 and introducing fireperf",
-      "source": "hackernews"
-    },
-    "47e46deb8950ef53": {
-      "date": "2026-11-24",
-      "title": "Making a dumb TV just smart enough",
-      "source": "hackernews"
-    },
-    "dbbe741f40867950": {
-      "date": "2026-11-24",
-      "title": "Drone Maps of Salvage Yards",
-      "source": "hackernews"
-    },
-    "f62c177c5f673800": {
-      "date": "2026-11-24",
-      "title": "Lowering Perplexity Without Scaling",
-      "source": "hackernews"
-    },
-    "09901b395d0588ac": {
-      "date": "2026-11-24",
-      "title": "Replit Missions",
-      "source": "producthunt"
-    },
-    "eaf0c7355b5c077c": {
-      "date": "2026-11-24",
-      "title": "Spikely",
-      "source": "producthunt"
-    },
-    "8a42a167a512992f": {
-      "date": "2026-11-24",
-      "title": "Snowly",
-      "source": "producthunt"
-    },
-    "d472ffd6041f8984": {
-      "date": "2026-11-24",
-      "title": "Branchery",
-      "source": "producthunt"
-    },
-    "fc16fd2a1b23d26d": {
-      "date": "2026-11-24",
-      "title": "Jot",
-      "source": "producthunt"
-    },
-    "a4a0c6fbe6231d4e": {
-      "date": "2026-11-24",
-      "title": "Tesla Self-Driving V15",
-      "source": "producthunt"
-    },
-    "6692a6671140681e": {
-      "date": "2026-11-24",
-      "title": "Kopyo",
-      "source": "producthunt"
-    },
-    "2f496bbea3b98d61": {
-      "date": "2026-11-24",
-      "title": "What are you Grateful for this Thanksgiving?",
-      "source": "devto"
-    },
-    "8aece5d2f48bd30f": {
-      "date": "2026-11-24",
-      "title": "The Third Cup: Change Never Sleeps",
-      "source": "devto"
-    },
-    "8a5048748cfde9dc": {
-      "date": "2026-11-24",
-      "title": "Proofreader vs. Rewriter vs. Prompt API: Test the Task, Not the Demo",
-      "source": "devto"
-    },
-    "f212d4bba2a4393e": {
-      "date": "2026-11-24",
-      "title": "Netlify Isn't Just a Static CDN: How Atomic Deploys, Edge Isolates, and Content-Addressed Storage Ac",
-      "source": "devto"
-    },
-    "1174545412eba94b": {
-      "date": "2026-11-24",
-      "title": "C# 15 Unpacked: Practical Use Cases for Unions with Real Examples",
-      "source": "devto"
-    },
-    "d22dd35e473d9537": {
-      "date": "2026-11-24",
-      "title": "🎨 NECOZ Art Class: The Day 35 Cats Painted a Portrait of the King 👑 | How Pixels Work",
-      "source": "devto"
-    },
-    "f7937ba16faa1db2": {
-      "date": "2026-11-24",
-      "title": "Why millions of agents don't need millions of VMs on Agent Substrate",
-      "source": "devto"
-    },
-    "1b8548da6315c6d4": {
-      "date": "2026-11-24",
-      "title": "Blobasaur and the 4th Cross way: how Zerodha's ~35-person tech team keeps shipping open source",
-      "source": "devto"
-    },
-    "7f5ec9c02b2216a6": {
-      "date": "2026-11-24",
-      "title": "8 Best MCP Gateways",
-      "source": "devto"
-    },
-    "2befba72cbd5b880": {
-      "date": "2026-11-24",
-      "title": "Rent the Job. Own the Life.",
-      "source": "devto"
-    },
     "81723bde7d02c93b": {
       "date": "2026-11-25",
       "title": "Rotara",
@@ -4770,6 +4635,186 @@
     "f9a66018c970cece": {
       "date": "2026-12-24",
       "title": "mongodb / mongo",
+      "source": "github"
+    },
+    "91220f10f5a66f85": {
+      "date": "2026-12-25",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "source": "hackernews"
+    },
+    "34dd2b762da7ae36": {
+      "date": "2026-12-25",
+      "title": "Getting Started with Open Models",
+      "source": "hackernews"
+    },
+    "aa22856a0c0f57f6": {
+      "date": "2026-12-25",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "source": "hackernews"
+    },
+    "6e3f3b4aa892a22b": {
+      "date": "2026-12-25",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "source": "hackernews"
+    },
+    "1368fc9fd3abf3dc": {
+      "date": "2026-12-25",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "source": "hackernews"
+    },
+    "b5f86a07a00d2cef": {
+      "date": "2026-12-25",
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "source": "hackernews"
+    },
+    "751feb327b81f5b0": {
+      "date": "2026-12-25",
+      "title": "The hard problem of consciousness doesn't correlate with anything",
+      "source": "hackernews"
+    },
+    "3de89322ee360364": {
+      "date": "2026-12-25",
+      "title": "Show HN: Say Sans – see how English sounds",
+      "source": "hackernews"
+    },
+    "48aa825d11383e67": {
+      "date": "2026-12-25",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "source": "hackernews"
+    },
+    "f5b2acf9d2b870f7": {
+      "date": "2026-12-25",
+      "title": "Roc is sans-io",
+      "source": "hackernews"
+    },
+    "c7ddf619ac0f9045": {
+      "date": "2026-12-25",
+      "title": "Skylight",
+      "source": "producthunt"
+    },
+    "679d4cc3712dc9bb": {
+      "date": "2026-12-25",
+      "title": "21st",
+      "source": "producthunt"
+    },
+    "5249d1f47f93e658": {
+      "date": "2026-12-25",
+      "title": "Flights by The Weather Channel",
+      "source": "producthunt"
+    },
+    "47503b9e53395eb9": {
+      "date": "2026-12-25",
+      "title": "Roblox Build",
+      "source": "producthunt"
+    },
+    "742468d0637844b3": {
+      "date": "2026-12-25",
+      "title": "Fastdive",
+      "source": "producthunt"
+    },
+    "cacad0167667ff3e": {
+      "date": "2026-12-25",
+      "title": "n8n Werk",
+      "source": "producthunt"
+    },
+    "dd0091e12ff9b622": {
+      "date": "2026-12-25",
+      "title": "Prismfold",
+      "source": "producthunt"
+    },
+    "d2dfa88409e0a823": {
+      "date": "2026-12-25",
+      "title": "My account got suspended, because of my own tool 😢",
+      "source": "devto"
+    },
+    "ea8334c7e76fbb9c": {
+      "date": "2026-12-25",
+      "title": "AI Dev: Specs Don't Work",
+      "source": "devto"
+    },
+    "9c3cf6846a6fabb4": {
+      "date": "2026-12-25",
+      "title": "I'm Exhausted.",
+      "source": "devto"
+    },
+    "d2f3b715b8ef59da": {
+      "date": "2026-12-25",
+      "title": "How I made a Python file locker that fights back",
+      "source": "devto"
+    },
+    "254c86d306f02da1": {
+      "date": "2026-12-25",
+      "title": "Revision 0 Is Not an Address: A React Race in Browser Tools",
+      "source": "devto"
+    },
+    "864c3c823d722eb8": {
+      "date": "2026-12-25",
+      "title": "Bench & Whiskers #02 - How Circuits Remember (Latches, Flip-Flops & That Fuzzy Middle Zone) 🐾",
+      "source": "devto"
+    },
+    "66fc4dc696895be2": {
+      "date": "2026-12-25",
+      "title": "Close Your Eyes to Take a Photo With Your Eyes Open",
+      "source": "devto"
+    },
+    "f075dc29273ec876": {
+      "date": "2026-12-25",
+      "title": "Property-based testing (vs. mutation testing)",
+      "source": "devto"
+    },
+    "6ab72245692b6841": {
+      "date": "2026-12-25",
+      "title": "Santa's route through eleven DigitalOcean regions",
+      "source": "devto"
+    },
+    "dcf1ff4403591ee3": {
+      "date": "2026-12-25",
+      "title": "Payments That Can't Double-Charge: Idempotency Lessons From a Lesson Marketplace",
+      "source": "devto"
+    },
+    "a007d135d213952f": {
+      "date": "2026-12-25",
+      "title": "google-gemini / demolab",
+      "source": "github"
+    },
+    "d37649da1014b56f": {
+      "date": "2026-12-25",
+      "title": "earendil-works / pi",
+      "source": "github"
+    },
+    "d7dc32f00be2e8f5": {
+      "date": "2026-12-25",
+      "title": "stablyai / orca",
+      "source": "github"
+    },
+    "f4dc7845d5a0da45": {
+      "date": "2026-12-25",
+      "title": "f / prompts.chat",
+      "source": "github"
+    },
+    "bd74c2a4ab5ba468": {
+      "date": "2026-12-25",
+      "title": "hacksider / Deep-Live-Cam",
+      "source": "github"
+    },
+    "04c2ea756fd7e571": {
+      "date": "2026-12-25",
+      "title": "BerriAI / litellm",
+      "source": "github"
+    },
+    "ea97e2f9b3078078": {
+      "date": "2026-12-25",
+      "title": "anthropics / skills",
+      "source": "github"
+    },
+    "d2e7f6acabc603da": {
+      "date": "2026-12-25",
+      "title": "pingdotgg / t3code",
+      "source": "github"
+    },
+    "32417d782202dbfd": {
+      "date": "2026-12-25",
+      "title": "anthropics / sandbox-runtime",
       "source": "github"
     }
   }
