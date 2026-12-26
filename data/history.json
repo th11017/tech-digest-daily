@@ -1,147 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-25T02:44:46.628315",
+  "last_updated": "2026-12-26T02:36:27.950072",
   "sent_items": {
-    "81723bde7d02c93b": {
-      "date": "2026-11-25",
-      "title": "Rotara",
-      "source": "producthunt"
-    },
-    "35214eab24330d49": {
-      "date": "2026-11-25",
-      "title": "Granular.Build",
-      "source": "producthunt"
-    },
-    "b414d01febb2a15a": {
-      "date": "2026-11-25",
-      "title": "Tendor",
-      "source": "producthunt"
-    },
-    "7c9ff67d353cce18": {
-      "date": "2026-11-25",
-      "title": "Cullman",
-      "source": "producthunt"
-    },
-    "95aa50f81c4764fe": {
-      "date": "2026-11-25",
-      "title": "Umami Manager",
-      "source": "producthunt"
-    },
-    "a482eff1e980790d": {
-      "date": "2026-11-25",
-      "title": "Finseo",
-      "source": "producthunt"
-    },
-    "21b7eae82bc071a5": {
-      "date": "2026-11-25",
-      "title": "tday.com",
-      "source": "producthunt"
-    },
-    "4b466618618dc889": {
-      "date": "2026-11-25",
-      "title": "Claude Ship",
-      "source": "producthunt"
-    },
-    "dc26a84476095aff": {
-      "date": "2026-11-25",
-      "title": "The Third Cup: After Everything Has a Name",
-      "source": "devto"
-    },
-    "d66ad521ab0caf3e": {
-      "date": "2026-11-25",
-      "title": "Why Your Android App Drops Frames: The Jetpack Compose Architecture Guide That Fixes Recomposition F",
-      "source": "devto"
-    },
-    "6a6d048a03b836c3": {
-      "date": "2026-11-25",
-      "title": "Why Your AI Release Notes Hallucinate: The \"Why vs What\" Problem in Git History",
-      "source": "devto"
-    },
-    "416948b554e80a79": {
-      "date": "2026-11-25",
-      "title": "I Let Claude Code Create My AWS Account",
-      "source": "devto"
-    },
-    "3016519eb10091db": {
-      "date": "2026-11-25",
-      "title": "A Year of Hacking: a Cloudinary Hackathon Retrospective",
-      "source": "devto"
-    },
-    "6fc3825fc6e9c967": {
-      "date": "2026-11-25",
-      "title": "String Type In C",
-      "source": "devto"
-    },
-    "9ec17bd57132d706": {
-      "date": "2026-11-25",
-      "title": "How One Blind Reply on X Took Me to DeepMind's London HQ Twice",
-      "source": "devto"
-    },
-    "1b59ed173395c00a": {
-      "date": "2026-11-25",
-      "title": "The Art of the Canary in the Age of AI",
-      "source": "devto"
-    },
-    "18228b4d61ff50ad": {
-      "date": "2026-11-25",
-      "title": "Lazy Senior Dev Mode Made My App Smaller. Was It Better?",
-      "source": "devto"
-    },
-    "338a61f7908e350c": {
-      "date": "2026-11-25",
-      "title": "Tuesday music",
-      "source": "devto"
-    },
-    "90cede4cba6a9014": {
-      "date": "2026-11-25",
-      "title": "Ternary Bonsai 2.5 27B",
-      "source": "hackernews"
-    },
-    "03061f7a974feac9": {
-      "date": "2026-11-25",
-      "title": "Matrix Multiplication is Θ(n^2.25) [pdf]",
-      "source": "hackernews"
-    },
-    "76d1ff43ef752155": {
-      "date": "2026-11-25",
-      "title": "PenGPT: A Generative Transformer for Handwriting and Sketches",
-      "source": "hackernews"
-    },
-    "d62fb8a47f8596e8": {
-      "date": "2026-11-25",
-      "title": "Button Sounds – collection of professionally-recorded button clicks and presses",
-      "source": "hackernews"
-    },
-    "170fd8d88b5225b2": {
-      "date": "2026-11-25",
-      "title": "I've been drinking wine in my kitchen",
-      "source": "hackernews"
-    },
-    "361a95afbb6bdcde": {
-      "date": "2026-11-25",
-      "title": "Bypassing iOS Safari's 60 FPS Limit to Build Web Applications That Feel Native",
-      "source": "hackernews"
-    },
-    "9b05556798a99e4c": {
-      "date": "2026-11-25",
-      "title": "Marginalia Search, Money, C++, Rust, AI, Stuff",
-      "source": "hackernews"
-    },
-    "7dcddf3f7c27b026": {
-      "date": "2026-11-25",
-      "title": "Serving Qwen via AWS Lambdas for fun and 80x negative profit",
-      "source": "hackernews"
-    },
-    "6cc4943646224a7b": {
-      "date": "2026-11-25",
-      "title": "Gemini refused to give me the lyrics to Twinkle Twinkle Little Star",
-      "source": "hackernews"
-    },
-    "35b728433848a57c": {
-      "date": "2026-11-25",
-      "title": "Show HN: U.S. Interstate Weather",
-      "source": "hackernews"
-    },
     "5576a05469a2eee8": {
       "date": "2026-11-26",
       "title": "Hai",
@@ -4815,6 +4675,181 @@
     "32417d782202dbfd": {
       "date": "2026-12-25",
       "title": "anthropics / sandbox-runtime",
+      "source": "github"
+    },
+    "6944c77bcc7a54f1": {
+      "date": "2026-12-26",
+      "title": "Freenet 1.0",
+      "source": "hackernews"
+    },
+    "14a0e35ac3da88f5": {
+      "date": "2026-12-26",
+      "title": "Inference Cooperative",
+      "source": "hackernews"
+    },
+    "5c1c26bff62e9e95": {
+      "date": "2026-12-26",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "source": "hackernews"
+    },
+    "13acd559f7bd05a8": {
+      "date": "2026-12-26",
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "source": "hackernews"
+    },
+    "4f21c1891b01a537": {
+      "date": "2026-12-26",
+      "title": "I Built a Ruby Compiler",
+      "source": "hackernews"
+    },
+    "00ef49ed5a632a3d": {
+      "date": "2026-12-26",
+      "title": "Evil Attractor States in LLMs",
+      "source": "hackernews"
+    },
+    "c04723f8143d1523": {
+      "date": "2026-12-26",
+      "title": "150 Years of the Telephone",
+      "source": "hackernews"
+    },
+    "11c77d19d7db8d19": {
+      "date": "2026-12-26",
+      "title": "Dolphin Progress Release 2612",
+      "source": "hackernews"
+    },
+    "54f63e3e49a39889": {
+      "date": "2026-12-26",
+      "title": "Thin NbP wires outperform copper in computer chips – ASM International",
+      "source": "hackernews"
+    },
+    "b7b927c54b10af70": {
+      "date": "2026-12-26",
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "source": "hackernews"
+    },
+    "de973cd584e5fdb3": {
+      "date": "2026-12-26",
+      "title": "HeyMint",
+      "source": "producthunt"
+    },
+    "f8efb768780a6012": {
+      "date": "2026-12-26",
+      "title": "Comilla",
+      "source": "producthunt"
+    },
+    "3a32542b18968c9d": {
+      "date": "2026-12-26",
+      "title": "Diffkind",
+      "source": "producthunt"
+    },
+    "50ca4c3a5665371a": {
+      "date": "2026-12-26",
+      "title": "Vercel Drives",
+      "source": "producthunt"
+    },
+    "07857e96f78f8bc9": {
+      "date": "2026-12-26",
+      "title": "Sound Generation in ChatGPT and Codex",
+      "source": "producthunt"
+    },
+    "e333ec1b922fd205": {
+      "date": "2026-12-26",
+      "title": "Neutrino-2",
+      "source": "producthunt"
+    },
+    "554ceb1668b3a2d9": {
+      "date": "2026-12-26",
+      "title": "Apps in ElevenCreative",
+      "source": "producthunt"
+    },
+    "a50c2f82a59994cf": {
+      "date": "2026-12-26",
+      "title": "Airgen",
+      "source": "producthunt"
+    },
+    "e5a30e47d3a12b3f": {
+      "date": "2026-12-26",
+      "title": "What was your win this week!?",
+      "source": "devto"
+    },
+    "4bbfeda96d799cea": {
+      "date": "2026-12-26",
+      "title": "Replying to a comment is much harder now 😖",
+      "source": "devto"
+    },
+    "8b7429e814b9daa1": {
+      "date": "2026-12-26",
+      "title": "Free Coffee for Anyone Who Doesn't Ask",
+      "source": "devto"
+    },
+    "7b76974fa52b1cd9": {
+      "date": "2026-12-26",
+      "title": "It Looks Like a Game, But It's an Experiment: Interviewing My Playing Cards",
+      "source": "devto"
+    },
+    "9a331676b049492c": {
+      "date": "2026-12-26",
+      "title": "Elon Musk's Advice on Learning Finally Made Sense to Me.",
+      "source": "devto"
+    },
+    "7f146e373b02854a": {
+      "date": "2026-12-26",
+      "title": "The Third Cup: Stop-Motion All-Nighters vs. Chapter 3",
+      "source": "devto"
+    },
+    "3ce7454030bb0708": {
+      "date": "2026-12-26",
+      "title": "How Many Times Should an AI Agent Loop? Run Two Rounds and Stop",
+      "source": "devto"
+    },
+    "1da3e4c9ba81dc28": {
+      "date": "2026-12-26",
+      "title": "Show DEV: readme-common-sense v1.4.0 — Claude.ai Web, OpenCode/jcode Installer & Community Upgrades",
+      "source": "devto"
+    },
+    "be9e0bf6253f2a6e": {
+      "date": "2026-12-26",
+      "title": "My coding agent doesn't decide when it's done. A 9-line script does, and it has two holes",
+      "source": "devto"
+    },
+    "83235384b0db3f52": {
+      "date": "2026-12-26",
+      "title": "What's Your Favorite Animal, and Why? (Mine Is the Black Panther 🐆)",
+      "source": "devto"
+    },
+    "2a4f190b580ce22d": {
+      "date": "2026-12-26",
+      "title": "Thysrael / Horizon",
+      "source": "github"
+    },
+    "0b7e73ee563e350a": {
+      "date": "2026-12-26",
+      "title": "ccch1mneyyy / dsh-Go",
+      "source": "github"
+    },
+    "aa7fd75e985d47fc": {
+      "date": "2026-12-26",
+      "title": "Gamer92000 / echo-dot-assist",
+      "source": "github"
+    },
+    "7665473c05743b90": {
+      "date": "2026-12-26",
+      "title": "ccch1mneyyy / dsh-TUI",
+      "source": "github"
+    },
+    "1487f491e0bfbf35": {
+      "date": "2026-12-26",
+      "title": "pydantic / monty",
+      "source": "github"
+    },
+    "c1f4d54711909c17": {
+      "date": "2026-12-26",
+      "title": "armanlife / arman-vpn-client",
+      "source": "github"
+    },
+    "5b5da3d72e6cbe4a": {
+      "date": "2026-12-26",
+      "title": "0x0funky / agent-sprite-forge",
       "source": "github"
     }
   }
