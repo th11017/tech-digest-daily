@@ -1,147 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-27T01:52:51.364850",
+  "last_updated": "2026-12-28T02:21:13.134436",
   "sent_items": {
-    "7b98f09652ff1cf3": {
-      "date": "2026-11-27",
-      "title": "Doodle",
-      "source": "producthunt"
-    },
-    "2b91d156a22d9c30": {
-      "date": "2026-11-27",
-      "title": "Nookdeck",
-      "source": "producthunt"
-    },
-    "07f7bd3b40043ab2": {
-      "date": "2026-11-27",
-      "title": "Claude-Mem Cloud Sync",
-      "source": "producthunt"
-    },
-    "bf128a40e86408e5": {
-      "date": "2026-11-27",
-      "title": "Bifura",
-      "source": "producthunt"
-    },
-    "c5518fcd96900c23": {
-      "date": "2026-11-27",
-      "title": "Meboki",
-      "source": "producthunt"
-    },
-    "c1b8b4479557f1af": {
-      "date": "2026-11-27",
-      "title": "Transept AI",
-      "source": "producthunt"
-    },
-    "f72553c4cd1ca0a3": {
-      "date": "2026-11-27",
-      "title": "NEXUS",
-      "source": "producthunt"
-    },
-    "00a54d94f5f0a607": {
-      "date": "2026-11-27",
-      "title": "Chunkify",
-      "source": "producthunt"
-    },
-    "b4057b88094f23f0": {
-      "date": "2026-11-27",
-      "title": "Intel One Mono font (2023)",
-      "source": "hackernews"
-    },
-    "db346c81e0555ae4": {
-      "date": "2026-11-27",
-      "title": "AI made self-hosting fun again",
-      "source": "hackernews"
-    },
-    "82596407757c2836": {
-      "date": "2026-11-27",
-      "title": "YouTube Ad Punisher – Auto-reloads YouTube pages when an ad plays",
-      "source": "hackernews"
-    },
-    "67f71f74cf6f411b": {
-      "date": "2026-11-27",
-      "title": "AMD-specific fork of llama.cpp",
-      "source": "hackernews"
-    },
-    "fc03cd6499edd13e": {
-      "date": "2026-11-27",
-      "title": "Kamil Khan Mumtaz: Pakistani architect, admired at home, almost invisible abroad",
-      "source": "hackernews"
-    },
-    "5e6da20d451a8e45": {
-      "date": "2026-11-27",
-      "title": "CTO of 'RansomwareHelp' indicted for wire fraud",
-      "source": "hackernews"
-    },
-    "3b2c2f0f0c715333": {
-      "date": "2026-11-27",
-      "title": "Company Culture = Slack Emoji ÷ √Headcount",
-      "source": "hackernews"
-    },
-    "acf392fa0d7ebe14": {
-      "date": "2026-11-27",
-      "title": "Hard Drive pricing has gotten bad",
-      "source": "hackernews"
-    },
-    "68a20b125f0d6158": {
-      "date": "2026-11-27",
-      "title": "Novita, StreamLake, etc. are ByteDance Ark wrappers",
-      "source": "hackernews"
-    },
-    "9d668111955320f6": {
-      "date": "2026-11-27",
-      "title": "New AI research suggests AI bubble bursting and to expect major market collapse",
-      "source": "hackernews"
-    },
-    "e88e7ba8c3286cac": {
-      "date": "2026-11-27",
-      "title": "Nostalgia and the AI Productivity Paradox",
-      "source": "devto"
-    },
-    "e1690a610d8f51c0": {
-      "date": "2026-11-27",
-      "title": "I Built AI Test Automation. Today, I Went Back to Manual Testing.",
-      "source": "devto"
-    },
-    "15d9ca971a6507a1": {
-      "date": "2026-11-27",
-      "title": "On reviewing AI-generated code",
-      "source": "devto"
-    },
-    "06d8707bfc77b649": {
-      "date": "2026-11-27",
-      "title": "From a feed full of Fable 5.2 demos to a 20-episode Indian epic: how I built \"The Eighteen Days\"",
-      "source": "devto"
-    },
-    "b716ad5b7ae967a7": {
-      "date": "2026-11-27",
-      "title": "Your Second Brain Is Just A Digital Hoarding Pile (And How To Fix It)",
-      "source": "devto"
-    },
-    "a039cf3f1b63f6a6": {
-      "date": "2026-11-27",
-      "title": "Why Can't We Just #include \"functions.c\" in \"main.c\"? 🤔",
-      "source": "devto"
-    },
-    "5ff2f6be1309fb97": {
-      "date": "2026-11-27",
-      "title": "My Simulation Exaggerated the Cost of My Own Safety Feature",
-      "source": "devto"
-    },
-    "b5cfb7c453afc2d5": {
-      "date": "2026-11-27",
-      "title": "Before You Trust the Canary, Plant a Bug",
-      "source": "devto"
-    },
-    "33882702ca4a1d3f": {
-      "date": "2026-11-27",
-      "title": "Benchmarking Gemma 4 E2B with Long Contexts",
-      "source": "devto"
-    },
-    "fd816766be799971": {
-      "date": "2026-11-27",
-      "title": "[Kalamos Devlog] After Open-Sourcing: v0.2 to v0.7 Feature Evolution and Using Multi-Agents to Revie",
-      "source": "devto"
-    },
     "53fe902a8ac92f1f": {
       "date": "2026-11-28",
       "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
@@ -4870,6 +4730,171 @@
     "160379512105d36c": {
       "date": "2026-12-27",
       "title": "My claims agent would have paid LKR 3 million on claims it should have refused",
+      "source": "devto"
+    },
+    "f90e9fa40a57021e": {
+      "date": "2026-12-28",
+      "title": "Pulling up the ladder, locking down the future",
+      "source": "hackernews"
+    },
+    "1362d353de890824": {
+      "date": "2026-12-28",
+      "title": "New Collision Attacks on SHA-512",
+      "source": "hackernews"
+    },
+    "eee55572b669dc3f": {
+      "date": "2026-12-28",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "source": "hackernews"
+    },
+    "3df3c1aa3539966c": {
+      "date": "2026-12-28",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "source": "hackernews"
+    },
+    "955cda7169157f5e": {
+      "date": "2026-12-28",
+      "title": "Everything I know about arithmetic tensor geometry",
+      "source": "hackernews"
+    },
+    "7459cc682189e17f": {
+      "date": "2026-12-28",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "source": "hackernews"
+    },
+    "8d375a48574ab0e7": {
+      "date": "2026-12-28",
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "source": "hackernews"
+    },
+    "39f621708931b77f": {
+      "date": "2026-12-28",
+      "title": "Open Source Is Broken",
+      "source": "hackernews"
+    },
+    "a0ca24a0393a6c7a": {
+      "date": "2026-12-28",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "source": "hackernews"
+    },
+    "57258d6f625ddd1b": {
+      "date": "2026-12-28",
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "source": "hackernews"
+    },
+    "378686a89bace820": {
+      "date": "2026-12-28",
+      "title": "Hy4.1-flash",
+      "source": "producthunt"
+    },
+    "4c9eafe3fb62da08": {
+      "date": "2026-12-28",
+      "title": "Traversal: Remote Desktop",
+      "source": "producthunt"
+    },
+    "1f50ead1ff6d7aa6": {
+      "date": "2026-12-28",
+      "title": "T3 Code v0.1.18",
+      "source": "producthunt"
+    },
+    "745545cca50990ec": {
+      "date": "2026-12-28",
+      "title": "Tower of HN",
+      "source": "producthunt"
+    },
+    "cf523b012314d010": {
+      "date": "2026-12-28",
+      "title": "Blood Browser",
+      "source": "producthunt"
+    },
+    "e410c2810f7db1d4": {
+      "date": "2026-12-28",
+      "title": "Reverse API Engineer",
+      "source": "producthunt"
+    },
+    "945c96c55e7e0db4": {
+      "date": "2026-12-28",
+      "title": "whatthefuck.in",
+      "source": "producthunt"
+    },
+    "81fb0b6406ba5bb8": {
+      "date": "2026-12-28",
+      "title": "Panniantong / Agent-Reach",
+      "source": "github"
+    },
+    "a6f6ce8cf66ece76": {
+      "date": "2026-12-28",
+      "title": "openai / whisper",
+      "source": "github"
+    },
+    "e97d3d71d6931173": {
+      "date": "2026-12-28",
+      "title": "yushui2022 / Moltskin-Browser",
+      "source": "github"
+    },
+    "ab5f9bcbb4f71dc7": {
+      "date": "2026-12-28",
+      "title": "HeyPuter / everything",
+      "source": "github"
+    },
+    "73717d6489b48e63": {
+      "date": "2026-12-28",
+      "title": "lusor-ai / lusor",
+      "source": "github"
+    },
+    "53850f444af23170": {
+      "date": "2026-12-28",
+      "title": "NVIDIA / warp",
+      "source": "github"
+    },
+    "bcd3caf01ada67ac": {
+      "date": "2026-12-28",
+      "title": "🛡️ Meet the Armoured Adventurers",
+      "source": "devto"
+    },
+    "a6a34d315338edf0": {
+      "date": "2026-12-28",
+      "title": "The Startup Café Weekly ☕ Edition 3, the holiday table",
+      "source": "devto"
+    },
+    "f3795ae8c652e1b8": {
+      "date": "2026-12-28",
+      "title": "🐾 DEV Pet Corner #12: Show Us Your Pets!",
+      "source": "devto"
+    },
+    "6991830c2106b7c0": {
+      "date": "2026-12-28",
+      "title": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
+      "source": "devto"
+    },
+    "e0fa129c54624418": {
+      "date": "2026-12-28",
+      "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
+      "source": "devto"
+    },
+    "cdfed258540cccf6": {
+      "date": "2026-12-28",
+      "title": "DEV.to feels human, while LinkedIn feels like a robot town.",
+      "source": "devto"
+    },
+    "8659950bf7172466": {
+      "date": "2026-12-28",
+      "title": "I'm 13 and I Just Bought My First .com: akhourisystems.com 🥹",
+      "source": "devto"
+    },
+    "99f51a2be549f779": {
+      "date": "2026-12-28",
+      "title": "We Moved Our Production Cloud Off Spring Boot. Here's What Broke.",
+      "source": "devto"
+    },
+    "387ae15d925c8fbf": {
+      "date": "2026-12-28",
+      "title": "A transit router in plain Python, load-tested on App Platform",
+      "source": "devto"
+    },
+    "fb3d565894f59139": {
+      "date": "2026-12-28",
+      "title": "The Permission Was True When My AI Agent Checked. It Wasn't When the Email Landed.",
       "source": "devto"
     }
   }
