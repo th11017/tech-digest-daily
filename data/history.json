@@ -1,147 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-29T04:23:39.876869",
+  "last_updated": "2026-12-30T02:58:30.473579",
   "sent_items": {
-    "e400b7891ea4e250": {
-      "date": "2026-11-29",
-      "title": "Audible removes download option for purchased audiobooks",
-      "source": "hackernews"
-    },
-    "d09e8118739d86e7": {
-      "date": "2026-11-29",
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "source": "hackernews"
-    },
-    "df1f915d7a9a2a3e": {
-      "date": "2026-11-29",
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "source": "hackernews"
-    },
-    "6cd974416386243a": {
-      "date": "2026-11-29",
-      "title": "Gmail \"Send as\" ends January 2027",
-      "source": "hackernews"
-    },
-    "49dd66cd5806d279": {
-      "date": "2026-11-29",
-      "title": "PocketBase has moved off GitHub",
-      "source": "hackernews"
-    },
-    "e0924c9a2df9a8db": {
-      "date": "2026-11-29",
-      "title": "Computer Disease (2020)",
-      "source": "hackernews"
-    },
-    "0471e892b71b790a": {
-      "date": "2026-11-29",
-      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-      "source": "hackernews"
-    },
-    "046699d5377fbbf6": {
-      "date": "2026-11-29",
-      "title": "The importance of understanding what the fuck is going on",
-      "source": "hackernews"
-    },
-    "445f422a704d1b70": {
-      "date": "2026-11-29",
-      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-      "source": "hackernews"
-    },
-    "501c7bebbb30cd33": {
-      "date": "2026-11-29",
-      "title": "Lua as a Query Language",
-      "source": "hackernews"
-    },
-    "72dd0b87de3a68b9": {
-      "date": "2026-11-29",
-      "title": "NOVA",
-      "source": "producthunt"
-    },
-    "c6549331daeadb07": {
-      "date": "2026-11-29",
-      "title": "Superrelay",
-      "source": "producthunt"
-    },
-    "0db09ae5a7583521": {
-      "date": "2026-11-29",
-      "title": "Tano",
-      "source": "producthunt"
-    },
-    "a546c7045918f540": {
-      "date": "2026-11-29",
-      "title": "gutcheck",
-      "source": "producthunt"
-    },
-    "e4f58565668ae07e": {
-      "date": "2026-11-29",
-      "title": "Cognition SWE-2.1",
-      "source": "producthunt"
-    },
-    "0d73e125c3ff587b": {
-      "date": "2026-11-29",
-      "title": "airoom",
-      "source": "producthunt"
-    },
-    "60fbb55db68f28d6": {
-      "date": "2026-11-29",
-      "title": "RankTheSearch",
-      "source": "producthunt"
-    },
-    "2e50c89f53ae4587": {
-      "date": "2026-11-29",
-      "title": "Bento",
-      "source": "producthunt"
-    },
-    "5ea7b3e32b53e5e1": {
-      "date": "2026-11-29",
-      "title": "I Opened My Diary to Solve His Problem. He Didn't Expect What He Saw.",
-      "source": "devto"
-    },
-    "b7666e52dcd190d9": {
-      "date": "2026-11-29",
-      "title": "What If Every AI Model Was a Pokémon? I Built It.",
-      "source": "devto"
-    },
-    "b1440c9303d6644a": {
-      "date": "2026-11-29",
-      "title": "30 minutes, they said 😅",
-      "source": "devto"
-    },
-    "04a41419efdfaaf7": {
-      "date": "2026-11-29",
-      "title": "One Developer, Five Roles",
-      "source": "devto"
-    },
-    "764111be6c7e4384": {
-      "date": "2026-11-29",
-      "title": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.",
-      "source": "devto"
-    },
-    "fdd9715d84543e9d": {
-      "date": "2026-11-29",
-      "title": "Per My Last Email.",
-      "source": "devto"
-    },
-    "a46879c1cac5e3c5": {
-      "date": "2026-11-29",
-      "title": "I put a ghost on Kiro's Approve button",
-      "source": "devto"
-    },
-    "642ecc3b531ae116": {
-      "date": "2026-11-29",
-      "title": "Can AI agents maintain our software architecture documentation?",
-      "source": "devto"
-    },
-    "50299f8299fceff8": {
-      "date": "2026-11-29",
-      "title": "I'm an AI engineer in Egypt. Here's what I've actually built.",
-      "source": "devto"
-    },
-    "d24cf7cdb90d4b1d": {
-      "date": "2026-11-29",
-      "title": "Build a Portfolio That Opens Doors and Launch It as a Website with AI.",
-      "source": "devto"
-    },
     "3ff845b8a0dd4517": {
       "date": "2026-11-30",
       "title": "Aide",
@@ -4886,6 +4746,161 @@
       "date": "2026-12-29",
       "title": "thisnick / agent-wechat",
       "source": "github"
+    },
+    "63cef4fba8634b78": {
+      "date": "2026-12-30",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "source": "hackernews"
+    },
+    "c9b34351c5439b20": {
+      "date": "2026-12-30",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "source": "hackernews"
+    },
+    "3c708f969da5dbce": {
+      "date": "2026-12-30",
+      "title": "Europe's Electricity, Live",
+      "source": "hackernews"
+    },
+    "67943802fdc83b0b": {
+      "date": "2026-12-30",
+      "title": "Why is everyone making the same game?",
+      "source": "hackernews"
+    },
+    "5008a886173f082f": {
+      "date": "2026-12-30",
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "source": "hackernews"
+    },
+    "b710b61dbc4d0f62": {
+      "date": "2026-12-30",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "source": "hackernews"
+    },
+    "0f204de7a40623da": {
+      "date": "2026-12-30",
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "source": "hackernews"
+    },
+    "1ee63e379e382659": {
+      "date": "2026-12-30",
+      "title": "The next wave of software innovation will come from removing layers",
+      "source": "hackernews"
+    },
+    "8c4761e612c6b4d5": {
+      "date": "2026-12-30",
+      "title": "A £6 radar motion sensor that detects people through a closed door",
+      "source": "hackernews"
+    },
+    "e08f3b629dd5d93c": {
+      "date": "2026-12-30",
+      "title": "ChatGPT is not your friend",
+      "source": "hackernews"
+    },
+    "d70fe09b06e0461a": {
+      "date": "2026-12-30",
+      "title": "NVIDIA Open Computer Agent (NOCA)",
+      "source": "producthunt"
+    },
+    "c9be0ee9ea4691f2": {
+      "date": "2026-12-30",
+      "title": "Cloudy",
+      "source": "producthunt"
+    },
+    "323a8e7f62c2a314": {
+      "date": "2026-12-30",
+      "title": "Ask by AllthingsPM",
+      "source": "producthunt"
+    },
+    "0a3614bbc5e28baf": {
+      "date": "2026-12-30",
+      "title": "Wee Woo",
+      "source": "producthunt"
+    },
+    "859fa9c64b4dcc51": {
+      "date": "2026-12-30",
+      "title": "Rimlet",
+      "source": "producthunt"
+    },
+    "f9e9553a337a55ff": {
+      "date": "2026-12-30",
+      "title": "Stint Browser",
+      "source": "producthunt"
+    },
+    "7bd374441b5064f3": {
+      "date": "2026-12-30",
+      "title": "Latte",
+      "source": "producthunt"
+    },
+    "9554e43a0c7da336": {
+      "date": "2026-12-30",
+      "title": "Andromedus",
+      "source": "producthunt"
+    },
+    "3e548f05b94594c4": {
+      "date": "2026-12-30",
+      "title": "shinyobjectz / raea",
+      "source": "github"
+    },
+    "d7078bd140381c80": {
+      "date": "2026-12-30",
+      "title": "infiniflow / ragflow",
+      "source": "github"
+    },
+    "be8acfaf11180d2a": {
+      "date": "2026-12-30",
+      "title": "pbakaus / impeccable",
+      "source": "github"
+    },
+    "6195b454b7077a1a": {
+      "date": "2026-12-30",
+      "title": "DEV Gave Me a One Year Badge. I Made Some for You.",
+      "source": "devto"
+    },
+    "1c6d5be570d24852": {
+      "date": "2026-12-30",
+      "title": "CI/CD is underrated",
+      "source": "devto"
+    },
+    "1630177dc210c41c": {
+      "date": "2026-12-30",
+      "title": "An Open-Source Rust GPU Driver in Early Alpha Runs Gemma 4 Within 5% of NVIDIA's",
+      "source": "devto"
+    },
+    "3355fc4cfc47f35d": {
+      "date": "2026-12-30",
+      "title": "My AI agent said it cleared two queues. It never made the call.",
+      "source": "devto"
+    },
+    "46d5abf68c1f0c62": {
+      "date": "2026-12-30",
+      "title": "OpenAI's researchers couldn't say what their own AI agents decided",
+      "source": "devto"
+    },
+    "62e38b72370b5bd7": {
+      "date": "2026-12-30",
+      "title": "When Content Becomes Abundant, What Happens to Its Value?",
+      "source": "devto"
+    },
+    "f186d7f4596c2dff": {
+      "date": "2026-12-30",
+      "title": "Stop Letting LLMs Generate HTML: Declarative GenUI with A2UI, ADK, and React",
+      "source": "devto"
+    },
+    "cfff035dc2d02028": {
+      "date": "2026-12-30",
+      "title": "mouse click test",
+      "source": "devto"
+    },
+    "a1753e6be487d207": {
+      "date": "2026-12-30",
+      "title": "My agent team costs 3.3x one chat. Here is what it bought.",
+      "source": "devto"
+    },
+    "8f9dfa485af15d57": {
+      "date": "2026-12-30",
+      "title": "try/catch Not Catching Async Errors? You Hung Up Too Soon",
+      "source": "devto"
     }
   }
 }
