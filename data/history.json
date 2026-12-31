@@ -1,147 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-30T02:58:30.473579",
+  "last_updated": "2026-12-31T03:00:27.440761",
   "sent_items": {
-    "3ff845b8a0dd4517": {
-      "date": "2026-11-30",
-      "title": "Aide",
-      "source": "producthunt"
-    },
-    "103858afdf4e900e": {
-      "date": "2026-11-30",
-      "title": "DeskVac",
-      "source": "producthunt"
-    },
-    "adf13b6386f08ad0": {
-      "date": "2026-11-30",
-      "title": "T-Scriptor for iPhone & iPad",
-      "source": "producthunt"
-    },
-    "78ce8c3ef6e6767c": {
-      "date": "2026-11-30",
-      "title": "Pulldog",
-      "source": "producthunt"
-    },
-    "d4e408f348b92524": {
-      "date": "2026-11-30",
-      "title": "mellow",
-      "source": "producthunt"
-    },
-    "ee7ce57d4d479e12": {
-      "date": "2026-11-30",
-      "title": "Bobble.do",
-      "source": "producthunt"
-    },
-    "cd11586c43073d6d": {
-      "date": "2026-11-30",
-      "title": "Voice Cursor",
-      "source": "producthunt"
-    },
-    "82c4e51005f39c22": {
-      "date": "2026-11-30",
-      "title": "Rudimate",
-      "source": "producthunt"
-    },
-    "726cb17a94282561": {
-      "date": "2026-11-30",
-      "title": "Banned from Google?",
-      "source": "hackernews"
-    },
-    "391a8805ce46d4e1": {
-      "date": "2026-11-30",
-      "title": "If you want failover to work well, use it often",
-      "source": "hackernews"
-    },
-    "46f4a8a1bb1e495e": {
-      "date": "2026-11-30",
-      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "source": "hackernews"
-    },
-    "39ddf24b717da94f": {
-      "date": "2026-11-30",
-      "title": "Claude and I found a dwarf planet candidate",
-      "source": "hackernews"
-    },
-    "9a5961f7f12fd285": {
-      "date": "2026-11-30",
-      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-      "source": "hackernews"
-    },
-    "04048d64bc691229": {
-      "date": "2026-11-30",
-      "title": "Post-Quantum Encryption Adoption",
-      "source": "hackernews"
-    },
-    "36ed469d2d4e8172": {
-      "date": "2026-11-30",
-      "title": "Self-hosted software development factory",
-      "source": "hackernews"
-    },
-    "56047620beb78009": {
-      "date": "2026-11-30",
-      "title": "Cyanobacterium can adapt to simulated Martian conditions",
-      "source": "hackernews"
-    },
-    "4110d6929546353f": {
-      "date": "2026-11-30",
-      "title": "Researchers make AI text generation up to 7.5x faster without changing output",
-      "source": "hackernews"
-    },
-    "61294944bcec8a81": {
-      "date": "2026-11-30",
-      "title": "How to Brew Solar Powered Coffee",
-      "source": "hackernews"
-    },
-    "57e9f2243c27490f": {
-      "date": "2026-11-30",
-      "title": "🍲 Welcome to the OSS Potluck Party! 🎉",
-      "source": "devto"
-    },
-    "3dc084713f9ccabf": {
-      "date": "2026-11-30",
-      "title": "🐾 DEV Pet Corner #8: Show Us Your Pets!",
-      "source": "devto"
-    },
-    "b4c10eee651dc093": {
-      "date": "2026-11-30",
-      "title": "I built a 3D Formula-style racing game in the browser (with online multiplayer) and the bugs nearly ",
-      "source": "devto"
-    },
-    "21cff4b3dc2fd2e6": {
-      "date": "2026-11-30",
-      "title": "No model grades the model. Then who grades the gate?",
-      "source": "devto"
-    },
-    "e02ac0a0191bf502": {
-      "date": "2026-11-30",
-      "title": "A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and Driven by an Agent",
-      "source": "devto"
-    },
-    "2e936e9b1f12221c": {
-      "date": "2026-11-30",
-      "title": "A WebMCP Tool Is Registered but Failing: Debug the Contract in Chrome",
-      "source": "devto"
-    },
-    "958c4c231e391193": {
-      "date": "2026-11-30",
-      "title": "C# 15 Unpacked: Collection Expressions Finally Take Arguments",
-      "source": "devto"
-    },
-    "8380a778f3d0a992": {
-      "date": "2026-11-30",
-      "title": "BeeLadybug: born from a daydream",
-      "source": "devto"
-    },
-    "5c822cadb22e885e": {
-      "date": "2026-11-30",
-      "title": "Node can finally mask WebSocket frames without a native addon",
-      "source": "devto"
-    },
-    "8dad5d466a070080": {
-      "date": "2026-11-30",
-      "title": "Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them)",
-      "source": "devto"
-    },
     "ee05ccb0cb31f21b": {
       "date": "2026-12-01",
       "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
@@ -4900,6 +4760,176 @@
     "8f9dfa485af15d57": {
       "date": "2026-12-30",
       "title": "try/catch Not Catching Async Errors? You Hung Up Too Soon",
+      "source": "devto"
+    },
+    "71917fa0247c0d70": {
+      "date": "2026-12-31",
+      "title": "Ideogram Canvas",
+      "source": "producthunt"
+    },
+    "6afd3da937307a72": {
+      "date": "2026-12-31",
+      "title": "Bloodmotion",
+      "source": "producthunt"
+    },
+    "888991909939fe17": {
+      "date": "2026-12-31",
+      "title": "Remote for Aware Sessions",
+      "source": "producthunt"
+    },
+    "5365f691c2758376": {
+      "date": "2026-12-31",
+      "title": "YapShelf",
+      "source": "producthunt"
+    },
+    "5ea77293c17838db": {
+      "date": "2026-12-31",
+      "title": "Left on README",
+      "source": "producthunt"
+    },
+    "4c266752fd8549e8": {
+      "date": "2026-12-31",
+      "title": "GitHub Copilot Automations for JetBrains",
+      "source": "producthunt"
+    },
+    "93c974cce82e96b6": {
+      "date": "2026-12-31",
+      "title": "Anvil",
+      "source": "producthunt"
+    },
+    "c6cbc406c2b44563": {
+      "date": "2026-12-31",
+      "title": "Wislet",
+      "source": "producthunt"
+    },
+    "d0e6d8e272db4a46": {
+      "date": "2026-12-31",
+      "title": "Ladybird is now available for Windows",
+      "source": "hackernews"
+    },
+    "705a67ce31a556f5": {
+      "date": "2026-12-31",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "source": "hackernews"
+    },
+    "1f71e3854dd54990": {
+      "date": "2026-12-31",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "source": "hackernews"
+    },
+    "49c1761fc65471c8": {
+      "date": "2026-12-31",
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "source": "hackernews"
+    },
+    "846821535b5fe282": {
+      "date": "2026-12-31",
+      "title": "Down the USB-C rabbit hole",
+      "source": "hackernews"
+    },
+    "c04c8eb67735ebb6": {
+      "date": "2026-12-31",
+      "title": "Vegetables are now half as nutritious than 60 years ago",
+      "source": "hackernews"
+    },
+    "506b1178d2e0112c": {
+      "date": "2026-12-31",
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "source": "hackernews"
+    },
+    "16475392b2f2bf8f": {
+      "date": "2026-12-31",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "source": "hackernews"
+    },
+    "2d0a33a758330418": {
+      "date": "2026-12-31",
+      "title": "Why I love Julia",
+      "source": "hackernews"
+    },
+    "2f9210996fedde72": {
+      "date": "2026-12-31",
+      "title": "Computer, Please",
+      "source": "hackernews"
+    },
+    "21302fb12d0b2e2d": {
+      "date": "2026-12-31",
+      "title": "cursor / plugins",
+      "source": "github"
+    },
+    "78ddb48b10aef7ae": {
+      "date": "2026-12-31",
+      "title": "OpenBMB / VoxCPM",
+      "source": "github"
+    },
+    "7344796a1c663646": {
+      "date": "2026-12-31",
+      "title": "coreyhaines31 / marketingskills",
+      "source": "github"
+    },
+    "49a1c7e387a4e695": {
+      "date": "2026-12-31",
+      "title": "firecrawl / firecrawl",
+      "source": "github"
+    },
+    "c3257d531a3c4d89": {
+      "date": "2026-12-31",
+      "title": "obra / superpowers",
+      "source": "github"
+    },
+    "3b20bea83af5247c": {
+      "date": "2026-12-31",
+      "title": "physicsdolphin / nv-uefi-unlocker",
+      "source": "github"
+    },
+    "6c266548ddc0a768": {
+      "date": "2026-12-31",
+      "title": "Who’s at Your Table? Come Sit for a While at The Third Cup",
+      "source": "devto"
+    },
+    "4d5e27d6eb085e5d": {
+      "date": "2026-12-31",
+      "title": "changelog-bot v1.0.0 Is Here!! 🎉🤖",
+      "source": "devto"
+    },
+    "39e3812ccc3fa3b8": {
+      "date": "2026-12-31",
+      "title": "A Rust GPU Driver Against NVIDIA's Own: Gemma 4 on an RTX 3050, Side by Side",
+      "source": "devto"
+    },
+    "e9d5ce26a7e1b398": {
+      "date": "2026-12-31",
+      "title": "Embracing the Delulu in 2027",
+      "source": "devto"
+    },
+    "7f4ec6066b5f7d59": {
+      "date": "2026-12-31",
+      "title": "Day 37 of Building CrowdWide — Another Social Platform? Yeah, I Know What You're Thinking. 💀",
+      "source": "devto"
+    },
+    "b5af93fa7d4d1804": {
+      "date": "2026-12-31",
+      "title": "A Clean MLflow Preview Can Still Hide the Original Input",
+      "source": "devto"
+    },
+    "629eeb14d094beea": {
+      "date": "2026-12-31",
+      "title": "I Optimized My Database. Then PostgreSQL Made Me Ask Better Questions.",
+      "source": "devto"
+    },
+    "8229c246ca9a8645": {
+      "date": "2026-12-31",
+      "title": "I tracked down what happened to the studio behind Sony's 2009 Indian PS2 game",
+      "source": "devto"
+    },
+    "a7755154c52ce21c": {
+      "date": "2026-12-31",
+      "title": "Nobody Attacked My AI Agent. It Picked Up a Password Anyway",
+      "source": "devto"
+    },
+    "d655f55346bd4fcc": {
+      "date": "2026-12-31",
+      "title": "When should each of us leave to be there at 19:00?",
       "source": "devto"
     }
   }
