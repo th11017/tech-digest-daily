@@ -1,147 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-31T03:00:27.440761",
+  "last_updated": "2027-01-01T03:10:40.252966",
   "sent_items": {
-    "ee05ccb0cb31f21b": {
-      "date": "2026-12-01",
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "source": "hackernews"
-    },
-    "6fe4d8f1e646b281": {
-      "date": "2026-12-01",
-      "title": "CrowdGPT – A Collaboratively Trained AI",
-      "source": "hackernews"
-    },
-    "17ce43b229c11d7b": {
-      "date": "2026-12-01",
-      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
-      "source": "hackernews"
-    },
-    "b5e5f9cdf7d82eb3": {
-      "date": "2026-12-01",
-      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-      "source": "hackernews"
-    },
-    "6eed03434833293f": {
-      "date": "2026-12-01",
-      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
-      "source": "hackernews"
-    },
-    "73b8a7ea39752560": {
-      "date": "2026-12-01",
-      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
-      "source": "hackernews"
-    },
-    "b11fcc8ece4abe51": {
-      "date": "2026-12-01",
-      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-      "source": "hackernews"
-    },
-    "03621ebbecfa9427": {
-      "date": "2026-12-01",
-      "title": "Hetzner Inference API",
-      "source": "hackernews"
-    },
-    "811cbe0c8090ce16": {
-      "date": "2026-12-01",
-      "title": "Bob's Company",
-      "source": "hackernews"
-    },
-    "88bc23003150358f": {
-      "date": "2026-12-01",
-      "title": "Chez Scheme from a Clojurian Perspective",
-      "source": "hackernews"
-    },
-    "e5ac93b8c12d03d6": {
-      "date": "2026-12-01",
-      "title": "Mistral Clipstral",
-      "source": "producthunt"
-    },
-    "bc06204c311bf28f": {
-      "date": "2026-12-01",
-      "title": "AWS Quick Docs, Sheets & Slides",
-      "source": "producthunt"
-    },
-    "439cce19a5479c5a": {
-      "date": "2026-12-01",
-      "title": "Bare Page",
-      "source": "producthunt"
-    },
-    "ca06b489849e4ed1": {
-      "date": "2026-12-01",
-      "title": "VideoGen ChatGPT Plugin",
-      "source": "producthunt"
-    },
-    "d420be65e86534a9": {
-      "date": "2026-12-01",
-      "title": "Tend",
-      "source": "producthunt"
-    },
-    "522280458de2e0cf": {
-      "date": "2026-12-01",
-      "title": "Browser Layer",
-      "source": "producthunt"
-    },
-    "be6775bd35524056": {
-      "date": "2026-12-01",
-      "title": "Reckon",
-      "source": "producthunt"
-    },
-    "0cff7215e622292e": {
-      "date": "2026-12-01",
-      "title": "Inba",
-      "source": "producthunt"
-    },
-    "1202ce4b94e00b94": {
-      "date": "2026-12-01",
-      "title": "🗓️ Monthly Dev Report: November 2026",
-      "source": "devto"
-    },
-    "5bda4906946258f0": {
-      "date": "2026-12-01",
-      "title": "The Third Cup: Still Unfinished Things",
-      "source": "devto"
-    },
-    "4099b7d7ceb1a826": {
-      "date": "2026-12-01",
-      "title": "Placeholder não é instrução: uma lição de UX no meu MVP",
-      "source": "devto"
-    },
-    "bc98f0b9f5018f84": {
-      "date": "2026-12-01",
-      "title": "2026 Developer Advent Calendars.",
-      "source": "devto"
-    },
-    "f07b71b69b0ae92a": {
-      "date": "2026-12-01",
-      "title": "What to do when users create multiple accounts to abuse your AI",
-      "source": "devto"
-    },
-    "af5c16b957191a98": {
-      "date": "2026-12-01",
-      "title": "What Does the MCP Apps 2.1 WebMCP Bridge Actually Expose?",
-      "source": "devto"
-    },
-    "993444833640d507": {
-      "date": "2026-12-01",
-      "title": "Should you split your agent's brain from its hands?",
-      "source": "devto"
-    },
-    "3d3a044859d719af": {
-      "date": "2026-12-01",
-      "title": "Dev Insights and Predictions and their Relevance",
-      "source": "devto"
-    },
-    "8d6dc08cb394bf45": {
-      "date": "2026-12-01",
-      "title": "What do you do when your side project stops being fun?",
-      "source": "devto"
-    },
-    "76af65dfce97543b": {
-      "date": "2026-12-01",
-      "title": "How a Language Made Me Cry Before I Even Started Learning It",
-      "source": "devto"
-    },
     "99b378792a0803a8": {
       "date": "2026-12-02",
       "title": "GWork",
@@ -4931,6 +4791,156 @@
       "date": "2026-12-31",
       "title": "When should each of us leave to be there at 19:00?",
       "source": "devto"
+    },
+    "b58ffa21d36583e5": {
+      "date": "2027-01-01",
+      "title": "Firecrawl People Search",
+      "source": "producthunt"
+    },
+    "039b1297dbd0b9b9": {
+      "date": "2027-01-01",
+      "title": "ActionMeshV2 by Meta",
+      "source": "producthunt"
+    },
+    "91702cafe55039f4": {
+      "date": "2027-01-01",
+      "title": "blood-dav",
+      "source": "producthunt"
+    },
+    "7cb5ac7e32e4fc46": {
+      "date": "2027-01-01",
+      "title": "Unsloth Creative Studio",
+      "source": "producthunt"
+    },
+    "610fdb9f2b9a884a": {
+      "date": "2027-01-01",
+      "title": "0security",
+      "source": "producthunt"
+    },
+    "85d045aa866395a9": {
+      "date": "2027-01-01",
+      "title": "Tesser",
+      "source": "producthunt"
+    },
+    "5298cbdfe27d4b96": {
+      "date": "2027-01-01",
+      "title": "Grok 5",
+      "source": "hackernews"
+    },
+    "eea0ff4136973bb8": {
+      "date": "2027-01-01",
+      "title": "Claude Sift Beacon Evidence",
+      "source": "hackernews"
+    },
+    "dffbcd69ed014293": {
+      "date": "2027-01-01",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "source": "hackernews"
+    },
+    "1120ae548ea4a51f": {
+      "date": "2027-01-01",
+      "title": "What Do People Do All Day?",
+      "source": "hackernews"
+    },
+    "551d4a77ffc9bdc5": {
+      "date": "2027-01-01",
+      "title": "Fil-C Forks",
+      "source": "hackernews"
+    },
+    "efb3cc5a396d7352": {
+      "date": "2027-01-01",
+      "title": "Open Problems in History",
+      "source": "hackernews"
+    },
+    "a1d4f06e3b5da22a": {
+      "date": "2027-01-01",
+      "title": "Grok 5 and River-1-Base",
+      "source": "hackernews"
+    },
+    "14b855f555a55a42": {
+      "date": "2027-01-01",
+      "title": "The $25B Eigenvector [pdf]",
+      "source": "hackernews"
+    },
+    "85599a78b9063562": {
+      "date": "2027-01-01",
+      "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+      "source": "hackernews"
+    },
+    "437c1285432ed38e": {
+      "date": "2027-01-01",
+      "title": "Chat titles and location data erroneously shared with fraud prevention provider",
+      "source": "hackernews"
+    },
+    "a66a70d44023ec08": {
+      "date": "2027-01-01",
+      "title": "Our 10th Year, and a New Home: DEV's 2026 in Review 🎉",
+      "source": "devto"
+    },
+    "f5a7b9ae00404edf": {
+      "date": "2027-01-01",
+      "title": "Monthly Dev Report: GRAND FINALE",
+      "source": "devto"
+    },
+    "0c395b5c58554d6c": {
+      "date": "2027-01-01",
+      "title": "In 2027, I Want to Ask “What Happened Next?” More Often",
+      "source": "devto"
+    },
+    "84b7d49212216b7e": {
+      "date": "2027-01-01",
+      "title": "Open source got me 0 contributors. Going private got me 130 users",
+      "source": "devto"
+    },
+    "83307469159c42e6": {
+      "date": "2027-01-01",
+      "title": "2026: The Year I Found My Identity. The Year That Changed Everything. ❤️",
+      "source": "devto"
+    },
+    "80479ec9b9a06344": {
+      "date": "2027-01-01",
+      "title": "6 months in: thank you, DEV, and the over 10,000 of you",
+      "source": "devto"
+    },
+    "4d0d2ed7b8b62680": {
+      "date": "2027-01-01",
+      "title": "Happy New Year 2027 ☕ A Thank You, a Story and a Request to The Startup Cafe",
+      "source": "devto"
+    },
+    "c8b0cfb3578e9b0a": {
+      "date": "2027-01-01",
+      "title": "Stop Writing New Year's Dev Resolutions — Run a 30-Minute Career Post-Mortem Instead",
+      "source": "devto"
+    },
+    "13c5ed26710095fd": {
+      "date": "2027-01-01",
+      "title": "I rebuilt India's monuments in three.js with Claude Opus 5.6, and now they have weather",
+      "source": "devto"
+    },
+    "8587058f937cd6de": {
+      "date": "2027-01-01",
+      "title": "When Should a Local Agent Test Write MLflow Feedback?",
+      "source": "devto"
+    },
+    "32d41bca1d59120c": {
+      "date": "2027-01-01",
+      "title": "soxoj / maigret",
+      "source": "github"
+    },
+    "6a3218732e1f489b": {
+      "date": "2027-01-01",
+      "title": "hatchet-dev / hatchet",
+      "source": "github"
+    },
+    "8715d70f7c6f5657": {
+      "date": "2027-01-01",
+      "title": "bytedance / deer-flow",
+      "source": "github"
+    },
+    "fd46f9049b4b951e": {
+      "date": "2027-01-01",
+      "title": "OpenBMB / MiniCPM-o",
+      "source": "github"
     }
   }
 }
