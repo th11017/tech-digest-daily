@@ -1,142 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2027-01-01T03:10:40.252966",
+  "last_updated": "2027-01-02T02:53:32.351415",
   "sent_items": {
-    "99b378792a0803a8": {
-      "date": "2026-12-02",
-      "title": "GWork",
-      "source": "producthunt"
-    },
-    "fa2eb64c9b55a8aa": {
-      "date": "2026-12-02",
-      "title": "Phanera",
-      "source": "producthunt"
-    },
-    "078f4ff56810c365": {
-      "date": "2026-12-02",
-      "title": "Amazon Ergo",
-      "source": "producthunt"
-    },
-    "da1be9aaae5c8000": {
-      "date": "2026-12-02",
-      "title": "Wellows 2.0",
-      "source": "producthunt"
-    },
-    "a6146ee529b31588": {
-      "date": "2026-12-02",
-      "title": "Atelier by Drippy",
-      "source": "producthunt"
-    },
-    "48e3c04443079cf7": {
-      "date": "2026-12-02",
-      "title": "Snuggly",
-      "source": "producthunt"
-    },
-    "bf06fa063d15f38e": {
-      "date": "2026-12-02",
-      "title": "Atelier Social MCP",
-      "source": "producthunt"
-    },
-    "03024c5c1e5317fd": {
-      "date": "2026-12-02",
-      "title": "I Provisioned My Keycloak Infrastructure With Terraform. Here’s What I’d Automate",
-      "source": "devto"
-    },
-    "35a9191d7e794aa6": {
-      "date": "2026-12-02",
-      "title": "Approved, but Locked Outside My Own House 🐝🔑",
-      "source": "devto"
-    },
-    "56093bb956d2d057": {
-      "date": "2026-12-02",
-      "title": "The TorchTPU Book: A Free Guide to PyTorch on Cloud TPU, With Numbers You Can Check",
-      "source": "devto"
-    },
-    "dd40838a95763f36": {
-      "date": "2026-12-02",
-      "title": "How a Small Team Ships Four Products: Our AI-Assisted Workflow, Start to Finish",
-      "source": "devto"
-    },
-    "f0a244bab546c946": {
-      "date": "2026-12-02",
-      "title": "Cloud SQL disaster recovery across regions: one approval, a fence, and what eight failovers taught u",
-      "source": "devto"
-    },
-    "5fe0e541d33a749f": {
-      "date": "2026-12-02",
-      "title": "My read-only AI agent found 3 AWS root causes in seconds. Then I learned why it was never wrong.",
-      "source": "devto"
-    },
-    "361514c2e1cc1e96": {
-      "date": "2026-12-02",
-      "title": "Claude Code Sabotage: My engine ran 300x slower, every motion ballooned to 2,000 lines, and the logi",
-      "source": "devto"
-    },
-    "80fcd4850c020920": {
-      "date": "2026-12-02",
-      "title": "How Does a Background Job Know the Database Is Busy?",
-      "source": "devto"
-    },
-    "35dd3cbdc290f833": {
-      "date": "2026-12-02",
-      "title": "🧑‍💻 Portfolio Revamp: Powered by Agents, Steered by Me 🤖",
-      "source": "devto"
-    },
-    "64499d452785b97c": {
-      "date": "2026-12-02",
-      "title": "Reliable Background Jobs in Node.js with BullMQ: Paid Twice, Still No Cake",
-      "source": "devto"
-    },
-    "8d05515c5ba37a78": {
-      "date": "2026-12-02",
-      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-      "source": "hackernews"
-    },
-    "13a4faa3da60dda2": {
-      "date": "2026-12-02",
-      "title": "Don't Trust People Who Talk Like This",
-      "source": "hackernews"
-    },
-    "e682cf2128f55a64": {
-      "date": "2026-12-02",
-      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
-      "source": "hackernews"
-    },
-    "0846f8eeba458ffa": {
-      "date": "2026-12-02",
-      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-      "source": "hackernews"
-    },
-    "b010de42a8b32f8b": {
-      "date": "2026-12-02",
-      "title": "TinyGo 0.45.0",
-      "source": "hackernews"
-    },
-    "f4044281c5314844": {
-      "date": "2026-12-02",
-      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-      "source": "hackernews"
-    },
-    "b9a13a76ff69b824": {
-      "date": "2026-12-02",
-      "title": "AI 'Prepping' for the Medium Term",
-      "source": "hackernews"
-    },
-    "45b1e1c66af37634": {
-      "date": "2026-12-02",
-      "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
-      "source": "hackernews"
-    },
-    "13cc6494e9ec2e58": {
-      "date": "2026-12-02",
-      "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
-      "source": "hackernews"
-    },
-    "39d193b8654c5d0a": {
-      "date": "2026-12-02",
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "source": "hackernews"
-    },
     "9082d1de55009edb": {
       "date": "2026-12-03",
       "title": "VoxFusion Command Mode",
@@ -4940,6 +4805,176 @@
     "fd46f9049b4b951e": {
       "date": "2027-01-01",
       "title": "OpenBMB / MiniCPM-o",
+      "source": "github"
+    },
+    "bb85457d16d0a45e": {
+      "date": "2027-01-02",
+      "title": "localhost has automatic subdomains",
+      "source": "hackernews"
+    },
+    "917a1a8254a7881d": {
+      "date": "2027-01-02",
+      "title": "TRELLIS.3",
+      "source": "hackernews"
+    },
+    "776438defddcd463": {
+      "date": "2027-01-02",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "source": "hackernews"
+    },
+    "9b210abefe04103d": {
+      "date": "2027-01-02",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "source": "hackernews"
+    },
+    "506f26a9ef764eb8": {
+      "date": "2027-01-02",
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "source": "hackernews"
+    },
+    "4a7648751ac9f7a4": {
+      "date": "2027-01-02",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "source": "hackernews"
+    },
+    "660a8e381488f64d": {
+      "date": "2027-01-02",
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "source": "hackernews"
+    },
+    "505ee72b069c1e1c": {
+      "date": "2027-01-02",
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "source": "hackernews"
+    },
+    "e6e5ff6eed695f27": {
+      "date": "2027-01-02",
+      "title": "OpenAudible has been discontinued",
+      "source": "hackernews"
+    },
+    "20a19a1c8daf04f2": {
+      "date": "2027-01-02",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "source": "hackernews"
+    },
+    "74b69fbf66e0ffec": {
+      "date": "2027-01-02",
+      "title": "Metal",
+      "source": "producthunt"
+    },
+    "da6453beefb6bcbf": {
+      "date": "2027-01-02",
+      "title": "Lucebox",
+      "source": "producthunt"
+    },
+    "752f73d81e8d5288": {
+      "date": "2027-01-02",
+      "title": "Kelvin",
+      "source": "producthunt"
+    },
+    "fc0259b7f4f42054": {
+      "date": "2027-01-02",
+      "title": "Convoza",
+      "source": "producthunt"
+    },
+    "515d32235f3d3c93": {
+      "date": "2027-01-02",
+      "title": "Hum",
+      "source": "producthunt"
+    },
+    "febaa9bea9282664": {
+      "date": "2027-01-02",
+      "title": "Sturdy",
+      "source": "producthunt"
+    },
+    "75ca4c1d90ffe0a3": {
+      "date": "2027-01-02",
+      "title": "Blober.io",
+      "source": "producthunt"
+    },
+    "6faadcfe348b0bb1": {
+      "date": "2027-01-02",
+      "title": "ZipTwig",
+      "source": "producthunt"
+    },
+    "0ebda4424cd57a90": {
+      "date": "2027-01-02",
+      "title": "6 New Year's Resolutions for a Developer Who Can't Slow Down",
+      "source": "devto"
+    },
+    "363c0be270defdc7": {
+      "date": "2027-01-02",
+      "title": "Stale Feature Flags: Seven Tills Took 10% Off. One Took It Personally",
+      "source": "devto"
+    },
+    "10455051b0c775e2": {
+      "date": "2027-01-02",
+      "title": "Ink & Diff: Your AI Moved the Code. Your Map Didn't.",
+      "source": "devto"
+    },
+    "092a4ea092eef668": {
+      "date": "2027-01-02",
+      "title": "How to Read Python MLflow Expectations in TypeScript Without Losing false",
+      "source": "devto"
+    },
+    "2e41a49dca559ea5": {
+      "date": "2027-01-02",
+      "title": "Dev Opportunity Radar #32: $500K YC Funding, AI Safety Fellowship, Kaggle's $50K Agent Challenge",
+      "source": "devto"
+    },
+    "1a89803d7b1589e9": {
+      "date": "2027-01-02",
+      "title": "Pip and the Lantern Workshop: A Storybook Guide to AI Agent Factories",
+      "source": "devto"
+    },
+    "352347a3a568f147": {
+      "date": "2027-01-02",
+      "title": "My 2027 Goals: Better Side Projects, 10 Research Papers and Some Very Small Models",
+      "source": "devto"
+    },
+    "8de502dcdac45a4b": {
+      "date": "2027-01-02",
+      "title": "A Rust GPU Driver on a Google Cloud T4: Gemma 4 at the Speed of NVIDIA's Own",
+      "source": "devto"
+    },
+    "a4092b5235d75352": {
+      "date": "2027-01-02",
+      "title": "2027: New year, New goals",
+      "source": "devto"
+    },
+    "8d9bb8e9fe6e7aa4": {
+      "date": "2027-01-02",
+      "title": "OpenAI Codex: From Sequential to Parallel Software Engineering",
+      "source": "devto"
+    },
+    "cc6198cb8b49496f": {
+      "date": "2027-01-02",
+      "title": "t8y2 / motty",
+      "source": "github"
+    },
+    "6920173d65fd847a": {
+      "date": "2027-01-02",
+      "title": "google / osv-scanner",
+      "source": "github"
+    },
+    "b4c1f3891d0e98fc": {
+      "date": "2027-01-02",
+      "title": "LadybirdBrowser / ladybird",
+      "source": "github"
+    },
+    "861d4c5ecdfff7a8": {
+      "date": "2027-01-02",
+      "title": "huggingface / speech-to-speech",
+      "source": "github"
+    },
+    "882ce923c486c28e": {
+      "date": "2027-01-02",
+      "title": "NVIDIA / SkillEvaluator",
+      "source": "github"
+    },
+    "2648ca5648c9a0a3": {
+      "date": "2027-01-02",
+      "title": "DavidHDev / react-bits",
       "source": "github"
     }
   }
